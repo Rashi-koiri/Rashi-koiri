@@ -241,6 +241,7 @@ motto: "Turning complex bugs into elegant digital experiences ✨"
 | <b>3rd Repo</b> | [`portfolio`](https://github.com/Rashi-koiri/portfolio) | `TypeScript` | Nov 13, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/portfolio) |
 | <b>4th Repo</b> | [`weather_app`](https://github.com/Rashi-koiri/weather_app) | `JavaScript` | Nov 13, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/weather_app) |
 | <b>5th Repo</b> | [`Soil_detection_prediction_crops`](https://github.com/Rashi-koiri/Soil_detection_prediction_crops) | `Python` | Nov 23, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/Soil_detection_prediction_crops) |
+| <b>6th Repo</b> | [`All_Python_codes`](https://github.com/Rashi-koiri/All_Python_Codes) | `Python` | Dec 20, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/All_Python_Codes) |
 
 
 <!-- REPOSITORIES_TIMELINE:END -->
