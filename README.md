@@ -246,7 +246,7 @@ motto: "Turning complex bugs into elegant digital experiences ✨"
   <h4>📦 <b>7th (Seventh Repository)</b>: <a href="https://github.com/Rashi-koiri/Food_Loop"><code>Food_Loop</code></a> <img src="https://img.shields.io/badge/Public-238636?style=flat-square&logo=github" alt="Public" /></h4>
   <p>📝 Exciting project in active development.</p>
   <p>
-    <img src="https://img.shields.io/badge/Language-JavaScript-6366f1?style=flat-square" alt="Language" />
+    <img src="https://img.shields.io/badge/Language-python-6366f1?style=flat-square" alt="Language" />
     <img src="https://img.shields.io/badge/Stars-⭐%200-yellow?style=flat-square" alt="Stars" />
     <img src="https://img.shields.io/badge/Created-Dec%2019,%202026-blue?style=flat-square" alt="Date" />
     <a href="https://github.com/Rashi-koiri/Food_Loop"><img src="https://img.shields.io/badge/Explore-View%20Repository%20↗-success?style=flat-square" alt="Explore" /></a>
