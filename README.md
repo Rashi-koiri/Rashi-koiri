@@ -264,7 +264,7 @@ motto: "Turning complex bugs into elegant digital experiences ✨"
 | <b>4th Repo</b> | [`weather_app`](https://github.com/Rashi-koiri/weather_app) | `JavaScript` | Nov 13, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/weather_app) |
 | <b>5th Repo</b> | [`Soil_detection_prediction_crops`](https://github.com/Rashi-koiri/Soil_detection_prediction_crops) | `Python` | Nov 23, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/Soil_detection_prediction_crops) |
 | <b>6th Repo</b> | [`All_Python_Codes`](https://github.com/Rashi-koiri/All_Python_Codes) | `Python` | Dec 19, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/All_Python_Codes) |
-| <b>7th Repo</b> | [`Food_Loop`](https://github.com/Rashi-koiri/Food_Loop) | `JavaScript` | Dec 19, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/Food_Loop) |
+| <b>7th Repo</b> | [`Food_Loop`](https://github.com/Rashi-koiri/Food_Loop) | `python` | Dec 19, 2026 | [Open Repo ↗](https://github.com/Rashi-koiri/Food_Loop) |
 
 
 <!-- REPOSITORIES_TIMELINE:END -->
